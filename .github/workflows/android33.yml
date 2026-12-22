@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - name: Ekstrak proyek
-        run: unzip -q arena-foundation-v0*.zip
+        run: unzip -q arena-foundation-v0_2.zip
       - name: Toolchain
         working-directory: arena
         run: rustup show
